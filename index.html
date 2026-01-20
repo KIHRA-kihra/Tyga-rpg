@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Daddy Tyga RPG</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="importmap">
+    {
+        "imports": {
+            "@google/generative-ai": "https://esm.run/@google/generative-ai"
+        }
+    }
+    </script>
+</head>
+<body>
+
+<div id="ui-layer">
+    <div class="stats-bar">
+        <span>📍 <span id="coords">0, 0</span></span>
+        <span>⌛ <span id="time">12:00</span></span>
+    </div>
+    <div id="event-log">Move to explore the world...</div>
+    <div id="screen"></div>
+</div>
+
+<div class="controls-container">
+    <button id="action-btn">INTERACT</button>
+    <div class="d-pad">
+        <button class="up" id="btn-up">▲</button>
+        <button class="left" id="btn-left">◀</button>
+        <button class="down" id="btn-down">▼</button>
+        <button class="right" id="btn-right">▶</button>
+    </div>
+</div>
+
+<script type="module" src="script.js"></script>.
+</body>
+</html>
